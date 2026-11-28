@@ -1,0 +1,9 @@
+{
+  "name": "warmup",
+  "version": "1.0.0",
+  "description": "Warmup Coffee website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
